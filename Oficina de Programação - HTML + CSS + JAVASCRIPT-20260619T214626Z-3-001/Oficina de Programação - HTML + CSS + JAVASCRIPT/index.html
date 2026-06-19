@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlipDumbo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Área de jogo (tudo que se move fica dentro dela) -->
+    <div id="area-jogo">
+
+        <!-- Personagem -->
+        <div class="Dumbo" id="dumbo-personagem">
+            <img src="IMG/Personagem/Dumbo.png" alt="Dumbo" width="100" height="100">
+        </div>
+
+        <!-- Os canos (obstáculos) são criados dinamicamente aqui via JavaScript -->
+        <div id="grupo-obstaculos"></div>
+
+        <!-- Pontuação (visível durante o jogo) -->
+        <div class="Pontuação">
+            <p>Pontuação: <span id="pontuacao-atual">0</span></p>
+            <p>Recorde: <span id="recorde-atual">0</span></p>
+            <p>Tempo: <span id="tempo-atual">0</span>s</p>
+        </div>
+
+    </div>
+
+    <!-- Tela de início -->
+    <div class="início" id="Jogar">
+        <h1>FlipDumbo</h1>
+        <p>FlipDumbo é um jogo de um elefante com orelhas grandes que voa. O objetivo do jogo é ajudar o elefante a voar o mais longe possível, evitando obstáculos para ganhar pontos. O jogo é simples e divertido, perfeito para todas as idades. Prepare-se para uma aventura emocionante com FlipDumbo!</p>
+        <p>Aperte <strong>ESPAÇO</strong> (ou toque na tela) para bater asas e desviar dos canos.</p>
+        <button id="iniciar">Jogar</button>
+    </div>
+
+    <!-- Fim de Jogo -->
+    <div class="FimDeJogo escondido" id="JogarNovamente">
+        <h2>Fim de Jogo</h2>
+        <p>Pontuação Final: <span id="ponto-final">0</span></p>
+        <p >Recorde: <span id="recorde-final">0</span></p>
+        <button id="recomencar">Jogar Novamente</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
